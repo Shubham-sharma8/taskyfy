@@ -253,3 +253,10 @@ Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for de
 
 Taskyfy is licensed under the [MIT License](LICENSE).
 © 2026 Taskyfy Contributors.
+
+---
+
+## Official Website & Cogify Ecosystem
+
+- **Official Product Page:** [Taskyfy — Minimal macOS Telemetry Studio & Activity Monitor](https://cogify.me/taskyfy)
+- **All 22 Free Cogify Apps:** [cogify.me/products](https://cogify.me/products) · [cogify.me](https://cogify.me)
